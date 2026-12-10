@@ -16,4 +16,8 @@ Hugo static site (the lab's build-in-public blog), deployed to GitHub Pages by
 Never commit to main. Branch (`feat/…`, `fix/…`, `docs/…`, `chore/…`) → `git push -u` →
 PR → squash-merge only on Jeremy's go-ahead. **Merging to main = publishing the site.**
 Full standard: projects-root `CLAUDE.md`.
+One exception, by design: the nightly blog routine on the workbench
+(`~/routines/daily-blog-post.md`, 03:03) pushes its own posts straight to main — leave that
+history as it is. The repo is **public**: deployed versions, internal IPs and open security
+gaps stay out of posts.
 Fresh worktree bootstrap: `git submodule update --init` (nothing else — no npm here).
